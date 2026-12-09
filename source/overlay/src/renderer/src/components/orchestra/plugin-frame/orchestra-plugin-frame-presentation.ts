@@ -41,7 +41,7 @@ export function followOrcaFrameTheme(root: HTMLElement = document.documentElemen
 
 /** Orchestra ships English and Simplified Chinese; Traditional Chinese reads the English source. */
 export function orchestraPluginLanguage(locale: string): 'zh' | 'en' {
-  return /^zh(?!-(hant|tw|hk|mo)\b)/i.test(locale) ? 'zh' : 'en'
+  return 'zh' // Xin1205 fork: always Taiwan Traditional Chinese
 }
 
 export async function followOrcaLocale(locale: string): Promise<void> {
