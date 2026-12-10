@@ -58,7 +58,7 @@ export function OrchestraRunSidebar({
             )}
           >
             <p className="line-clamp-2 break-words text-sm font-medium leading-6">
-              {entry.objective}
+              {(entry.objective === "Legacy orchestration state (inspect only)" ? "舊版編排紀錄（只能查看）" : entry.objective === "Legacy orchestration state (adopted; inspect only)" ? "舊版編排紀錄（已接管，只能查看）" : entry.objective)}
             </p>
             <p className="mt-2 truncate font-mono text-2xs text-muted-foreground">{entry.id}</p>
             {entry.legacy === 1 && (

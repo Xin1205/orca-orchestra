@@ -49,7 +49,7 @@ export function OrchestraRunContent({
                 {translate('orchestra.runView.objective', 'Run objective')}
               </p>
               <h2 className="whitespace-pre-wrap break-words text-xl font-semibold leading-8">
-                {run.objective}
+                {(run.objective === "Legacy orchestration state (inspect only)" ? "舊版編排紀錄（只能查看）" : run.objective === "Legacy orchestration state (adopted; inspect only)" ? "舊版編排紀錄（已接管，只能查看）" : run.objective)}
               </h2>
               <p className="mt-3 break-all font-mono text-xs text-muted-foreground">{run.id}</p>
             </div>
