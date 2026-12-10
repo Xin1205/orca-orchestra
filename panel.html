@@ -47410,11 +47410,11 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
 						children: [
 							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 								className: "line-clamp-2 break-words text-sm font-medium leading-6",
-								children: (entry.objective === "Legacy orchestration state (inspect only)" ? "舊版編排紀錄（只能查看）" : entry.objective === "Legacy orchestration state (adopted; inspect only)" ? "舊版編排紀錄（已接管，只能查看）" : entry.objective)
+								children: (entry.objective === "Legacy orchestration state (inspect only)" ? "舊版編排紀錄（只能查看）" : entry.objective === "Legacy orchestration state (adopted; inspect only)" ? "舊版編排紀錄（已接管，只能查看）" : entry.objective === "Mail from terminals in no Run" ? "沒歸入任何執行的終端機訊息" : entry.objective)
 							}),
 							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 								className: "mt-2 truncate font-mono text-2xs text-muted-foreground",
-								children: (entry.id === "run_legacy_local" ? "舊版本機紀錄" : entry.id)
+								children: (entry.id === "run_legacy_local" ? "舊版本機紀錄" : entry.id === "run_unbound" ? "未歸類" : entry.id)
 							}),
 							entry.legacy === 1 && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 								className: "mt-2 text-2xs text-muted-foreground",
@@ -49272,11 +49272,11 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
 						}),
 						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h2", {
 							className: "whitespace-pre-wrap break-words text-xl font-semibold leading-8",
-							children: (run.objective === "Legacy orchestration state (inspect only)" ? "舊版編排紀錄（只能查看）" : run.objective === "Legacy orchestration state (adopted; inspect only)" ? "舊版編排紀錄（已接管，只能查看）" : run.objective)
+							children: (run.objective === "Legacy orchestration state (inspect only)" ? "舊版編排紀錄（只能查看）" : run.objective === "Legacy orchestration state (adopted; inspect only)" ? "舊版編排紀錄（已接管，只能查看）" : run.objective === "Mail from terminals in no Run" ? "沒歸入任何執行的終端機訊息" : run.objective)
 						}),
 						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 							className: "mt-3 break-all font-mono text-xs text-muted-foreground",
-							children: (run.id === "run_legacy_local" ? "舊版本機紀錄" : run.id)
+							children: (run.id === "run_legacy_local" ? "舊版本機紀錄" : run.id === "run_unbound" ? "未歸類" : run.id)
 						})
 					]
 				}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {

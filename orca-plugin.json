@@ -4,7 +4,7 @@
   "execution": "trusted-worker",
   "id": "orchestra",
   "name": "Orchestra",
-  "version": "0.2.5",
+  "version": "0.2.6",
   "description": "看見並調度這台電腦或已存伺服器上的 Orca 編排任務：即時任務流程圖、工作者與決策，每次寫入都先預覽再送出。原文：See and steer Orca orchestration runs on this computer or a saved server: a live task DAG, workers and decisions, with every write previewed before it is sent.",
   "license": "MIT",
   "author": {
