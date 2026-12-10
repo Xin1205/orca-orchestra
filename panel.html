@@ -41181,7 +41181,7 @@ html.native-shell, html.native-shell body, html.native-shell #root, html.native-
 						children: translate("orchestra.actions.confirmWarning", "This runs once, without automatic retries on timeout or disconnect. It may affect an active agent.")
 					}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(DialogFooter, { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
-						variant: "ghost",
+						variant: "outline",
 						disabled: busy,
 						onClick: onClose,
 						children: translate("orchestra.actions.cancel", "Cancel")
@@ -47347,7 +47347,7 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
 					className: "mt-auto flex justify-end gap-2 pt-3",
 					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
 						type: "button",
-						variant: "ghost",
+						variant: "outline",
 						onClick: onClose,
 						children: translate("orchestra.actions.cancel", "Cancel")
 					}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Button, {
@@ -47454,7 +47454,7 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
 							children: translate("orchestra.runSidebar.identityHint", "Specify the coordinator that owns this Run. The runtime still checks authority; this page does not take over legacy Runs.")
 						}),
 						run?.coordinator_handle && /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
-							variant: "ghost",
+							variant: "outline",
 							size: "sm",
 							disabled: busy,
 							onClick: () => onCoordinatorChange(run.coordinator_handle ?? ""),
@@ -48256,7 +48256,7 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
 					observing && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: translate("orchestra.output.livePoll", "Observing every 3 seconds") }),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Button, {
 						size: "sm",
-						variant: "ghost",
+						variant: "outline",
 						disabled: !dispatchId || loading,
 						onClick: () => void read(),
 						children: [loading ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(LoadingSpinner, {}) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)(RefreshCw, {}), translate("orchestra.output.refresh", "Read latest")]
@@ -48378,7 +48378,7 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
 								onClick: () => setSelected(worker.dispatchId),
 								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Terminal, {}), translate("orchestra.worker.viewOutput", "View output")]
 							}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Button, {
-								variant: "ghost",
+								variant: "outline",
 								size: "sm",
 								disabled,
 								onClick: () => onAction({
@@ -49176,7 +49176,7 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
 								className: "flex flex-wrap items-center gap-2",
 								children: [
 									/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Button, {
-										variant: "ghost",
+										variant: "outline",
 										size: "sm",
 										disabled: scale <= MIN_ZOOM,
 										"aria-label": translate("orchestra.dag.zoomOut", "Zoom out"),
@@ -49191,7 +49191,7 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
 										children: [Math.round(scale * 100), "%"]
 									}),
 									/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Button, {
-										variant: "ghost",
+										variant: "outline",
 										size: "sm",
 										disabled: scale >= MAX_ZOOM,
 										"aria-label": translate("orchestra.dag.zoomIn", "Zoom in"),
@@ -49609,7 +49609,7 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
 							onClick: onRefresh,
 							children: translate("orchestra.mutation.inspect", "Refresh and inspect state")
 						}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
-							variant: "ghost",
+							variant: "outline",
 							size: "sm",
 							disabled: busy || loading,
 							onClick: onUnlock,

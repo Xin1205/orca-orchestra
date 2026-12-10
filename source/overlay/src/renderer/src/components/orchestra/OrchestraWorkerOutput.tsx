@@ -179,7 +179,7 @@ function OutputSnapshot({
         )}
         <Button
           size="sm"
-          variant="ghost"
+          variant="outline"
           disabled={!dispatchId || loading}
           onClick={() => void read()}
         >

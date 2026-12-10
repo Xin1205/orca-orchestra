@@ -113,7 +113,7 @@ export function OrchestraRunSidebar({
         </p>
         {run?.coordinator_handle && (
           <Button
-            variant="ghost"
+            variant="outline"
             size="sm"
             disabled={busy}
             onClick={() => onCoordinatorChange(run.coordinator_handle ?? '')}

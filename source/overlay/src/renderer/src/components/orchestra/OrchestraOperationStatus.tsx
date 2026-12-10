@@ -82,7 +82,7 @@ export function OrchestraOperationStatus({
             <Button variant="outline" size="sm" disabled={loading} onClick={onRefresh}>
               {translate('orchestra.mutation.inspect', 'Refresh and inspect state')}
             </Button>
-            <Button variant="ghost" size="sm" disabled={busy || loading} onClick={onUnlock}>
+            <Button variant="outline" size="sm" disabled={busy || loading} onClick={onUnlock}>
               {translate('orchestra.mutation.unlock', 'I have checked; unlock write operations')}
             </Button>
           </div>

@@ -153,7 +153,7 @@ export function OrchestraDag({
           </div>
           <div className="flex flex-wrap items-center gap-2">
             <Button
-              variant="ghost"
+              variant="outline"
               size="sm"
               disabled={scale <= MIN_ZOOM}
               aria-label={translate('orchestra.dag.zoomOut', 'Zoom out')}
@@ -168,7 +168,7 @@ export function OrchestraDag({
               {Math.round(scale * 100)}%
             </span>
             <Button
-              variant="ghost"
+              variant="outline"
               size="sm"
               disabled={scale >= MAX_ZOOM}
               aria-label={translate('orchestra.dag.zoomIn', 'Zoom in')}

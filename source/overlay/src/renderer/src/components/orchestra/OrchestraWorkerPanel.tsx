@@ -123,7 +123,7 @@ export function OrchestraWorkerPanel({
                   {translate('orchestra.worker.viewOutput', 'View output')}
                 </Button>
                 <Button
-                  variant="ghost"
+                  variant="outline"
                   size="sm"
                   disabled={disabled}
                   onClick={() => onAction({ kind: 'message', to: `dispatch:${worker.dispatchId}` })}

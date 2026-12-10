@@ -166,7 +166,7 @@ function OrchestraActionForm({
           )}
         </p>
         <div className="mt-auto flex justify-end gap-2 pt-3">
-          <Button type="button" variant="ghost" onClick={onClose}>
+          <Button type="button" variant="outline" onClick={onClose}>
             {translate('orchestra.actions.cancel', 'Cancel')}
           </Button>
           <Button type="submit" disabled={disabled || !coordinator.trim()}>

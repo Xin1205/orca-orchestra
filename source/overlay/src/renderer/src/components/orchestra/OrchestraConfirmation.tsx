@@ -80,7 +80,7 @@ export function OrchestraConfirmation({
           )}
         </p>
         <DialogFooter>
-          <Button variant="ghost" disabled={busy} onClick={onClose}>
+          <Button variant="outline" disabled={busy} onClick={onClose}>
             {translate('orchestra.actions.cancel', 'Cancel')}
           </Button>
           <Button disabled={disabled || busy} onClick={onConfirm}>
